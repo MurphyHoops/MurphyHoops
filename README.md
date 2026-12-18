@@ -19,7 +19,6 @@ My approach emphasizes explicit assumptions, rigorous derivations, formal verifi
 
 ## Contact
 
-- **X:** [@Murphy539272](https://x.com/Murphy539272)
 - **Email:** [deven.qian@gmail.com](mailto:deven.qian@gmail.com)
 
 *Research inquiries and thoughtful collaboration are welcome.*
